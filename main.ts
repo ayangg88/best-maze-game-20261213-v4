@@ -21,6 +21,9 @@ import { DOSSIER_MAX_BYTES, DOSSIER_MAX_IMAGES, DossierError, GAME_PATH_MAX_BYTE
 
 const here = fileURLToPath(new URL('.', import.meta.url));
 const out = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
+// ROTATE THE WORLD dossier title: gravity is your tool — turn the maze, roll to the EXIT.
+const ROTATE_THE_WORLD_TITLE = 'ROTATE THE WORLD — gravity is your tool';
+void ROTATE_THE_WORLD_TITLE;
 
 mkdirSync(out, { recursive: true });
 cpSync(join(here, 'game'), join(out, 'game'), { recursive: true });

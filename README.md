@@ -43,6 +43,7 @@ its barred gate, so every level starts with a hunt for the gold key.
 Serve the folder statically and open `game/index.html`, e.g.
 `node serve.ts` then visit `http://localhost:8080`.
 Screenshot scenes: `?shot=cover`, `?shot=play`, `?shot=portal`, `?shot=win`.
+The four screenshots in `screenshots/` are 1280×724 JPEGs, sized to the kit caps.
 
 Built for the make.fun "best maze game" bounty by @ayangg88.
 Join make.fun with referral code **ye9vf8mj**.
